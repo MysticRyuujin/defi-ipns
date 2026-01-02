@@ -1,6 +1,6 @@
 # Stoner Cats
 
-https://www.stonercats.com
+<https://www.stonercats.com>
 
 At time of writing URIs point to:
 
@@ -20,7 +20,8 @@ Hash is:
 
 Directory layout is basically `./json/<index>/(image|index).(jpg|json)`
 
-## pin hashes:
-```
+## Pin Hashes
+
+```text
 bafybeiekcju2fhktbb6bckdhw2pue3h2s4soe3g33mr2cchk2e7isda5pm
 ```

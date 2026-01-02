@@ -1,6 +1,6 @@
 # Couch Meme
 
-https://www.ourcouch.xyz/
+<https://www.ourcouch.xyz/>
 
 At time of writing URIs point to:
 
@@ -10,8 +10,9 @@ Images are:
 
 `ipfs://QmVpPazxXFwJFLdKKWYg4fXoURWGn5YgRtWWLBiH6xWxA4/<index>.png`
 
-## pin hashes:
-```
+## Pin Hashes
+
+```text
 QmNTuibZaWKjsiWGeLwPi3K5osW7Wjo9Pmy8FkDzCqpLKE
 QmVpPazxXFwJFLdKKWYg4fXoURWGn5YgRtWWLBiH6xWxA4
 ```
