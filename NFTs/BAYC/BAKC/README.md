@@ -1,6 +1,6 @@
 # Bored Ape Kennel Club
 
-https://boredapeyachtclub.com/#/kennel-club
+<https://boredapeyachtclub.com/#/kennel-club>
 
 There's no "provenance" page / file yet, but the hashes can be obtained here:
 
@@ -8,7 +8,7 @@ There's no "provenance" page / file yet, but the hashes can be obtained here:
 
 This will download a folder with files named 0 - 9999 inside. Each file contains the image hash of that index
 
-```
+```bash
 $ ipfs get bafybeie76n4eyyibvtzf45tt7xbnyd3jziwtdrgzr3rhcf57q4376yxgru
 
 $ cat QmZ72roeESQ7wvTRYG1H2u1Smq9R6GKKdcCHVQxhf1EDxY\0 | jq '.image'
